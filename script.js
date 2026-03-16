@@ -48,6 +48,7 @@
         } else {
             statusText.textContent = guess + " is incorrect. Enter guess here"
             flashBorder(inputAnswer, "rgb(255, 0, 0)")
+            console.log("yo")
         }
     }
 
