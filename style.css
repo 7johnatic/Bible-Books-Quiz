@@ -1,0 +1,26 @@
+﻿:root {
+    color-scheme: only light;
+}
+
+body {
+    color: rgb(229, 252, 255);
+    background-color: rgb(46, 46, 46);
+}
+
+h1 {
+    margin: 1px;
+}
+
+.welcome {
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+input {
+    border: 2px solid rgb(82, 82, 82);
+    border-style: solid;
+    outline: none;
+}
