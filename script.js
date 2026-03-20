@@ -62,9 +62,9 @@ async function main() {
     inputAnswer.addEventListener("keydown", function (e) {
         if (e.key == "Enter") {
             if (gameActive == true) {
-                console.log(answer)
                 guess = this.value
                 answer = bibleBooksList[currentBook]
+                console.log(answer)
                 onGuessEntered(guess, answer)
                 this.value = ""
                 if (currentBook >= 67) {
