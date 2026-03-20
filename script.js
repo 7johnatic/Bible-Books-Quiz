@@ -1,4 +1,4 @@
-﻿async function main() {
+async function main() {
     let statusText = document.querySelector('label')
     let inputAnswer = document.querySelector('input')
     let hintButton = document.querySelector('button')
@@ -48,7 +48,6 @@
         } else {
             statusText.textContent = guess + " is incorrect. Enter guess here"
             flashBorder(inputAnswer, "rgb(255, 0, 0)")
-            console.log("y")
         }
     }
 
