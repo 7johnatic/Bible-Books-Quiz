@@ -17,11 +17,7 @@
         let bibleBooksList = {}
 
         for (let i = 0; i < rawList.length; i++) {
-            if (i == 0) {
-                bibleBooksList[i + 1] = rawList[i] // i + 1 so it matches the number of the books in the bible
-            } else {
-                bibleBooksList[i + 1] = rawList[i].slice(2)
-            }
+            bibleBooksList[i + 1] = rawList[i].trim()
         }
         return bibleBooksList
     }
@@ -48,7 +44,6 @@
         } else {
             statusText.textContent = guess + " is incorrect. Enter guess here"
             flashBorder(inputAnswer, "rgb(255, 0, 0)")
-            console.log("y")
         }
     }
 
