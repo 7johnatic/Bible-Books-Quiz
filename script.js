@@ -1,4 +1,4 @@
-﻿async function main() {
+async function main() {
     let statusText = document.querySelector('label')
     let inputAnswer = document.querySelector('input')
     let hintButton = document.querySelector('button')
@@ -60,6 +60,7 @@
             if (gameActive == true) {
                 guess = this.value
                 answer = bibleBooksList[currentBook]
+                console.log(answer)
                 onGuessEntered(guess, answer)
                 this.value = ""
                 if (currentBook >= 67) {
